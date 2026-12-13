@@ -4,6 +4,14 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-12
+
+### Changed
+
+- `spec`: full section list and the `- AC-n:` line format.
+- `idea`: matches the fuller IDEA.md worksheet.
+- `explain`: can explain a milestone's changes (`/playbook:explain M3`).
+
 ## [0.1.0] - 2026-12-12
 
 ### Added
