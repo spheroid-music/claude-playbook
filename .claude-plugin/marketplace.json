@@ -1,0 +1,14 @@
+{
+  "name": "claude-playbook",
+  "owner": { "name": "spheroid-music" },
+  "metadata": {
+    "description": "The Claude project playbook as slash commands: spec-first kickoff, milestone loop, review panel, maintenance."
+  },
+  "plugins": [
+    {
+      "name": "playbook",
+      "source": "./plugins/playbook",
+      "description": "Every step of the Claude project playbook as a /playbook:<step> skill, plus read-only reviewer agents."
+    }
+  ]
+}

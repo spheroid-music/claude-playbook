@@ -1,0 +1,10 @@
+{
+  "name": "playbook",
+  "description": "Every step of the Claude project playbook as a /playbook:<step> skill, plus read-only reviewer agents. Pairs with claude-project-template.",
+  "version": "0.1.0",
+  "author": { "name": "spheroid-music" },
+  "homepage": "https://github.com/spheroid-music/claude-playbook",
+  "repository": "https://github.com/spheroid-music/claude-playbook",
+  "license": "MIT",
+  "keywords": ["workflow", "spec-driven", "review", "agents"]
+}

@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Validate the plugin: front matter, read-only reviewers, JSON, README table.
+# Usage: scripts/check
+set -euo pipefail
+exec python3 "$(dirname "${BASH_SOURCE[0]}")/check_plugin.py" "$@"
