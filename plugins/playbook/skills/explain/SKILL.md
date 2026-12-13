@@ -8,7 +8,9 @@ Recommended: Sonnet, medium effort. Opus for deep architecture questions.
 
 Topic: $ARGUMENTS
 
-1. Read the relevant code, decision records and docs first.
+1. Read the relevant code, decision records and docs first. If the topic is a milestone or
+   branch (e.g. `M3`), explain the change instead: read `git diff main...HEAD`, the progress
+   logs and any `.review/` round files, and include every judgment call the builder made.
 2. Explain at the level of a smart beginner: start from what it does for the user, then how
    it works, then why it's built this way (link the decision record). Use one concrete example
    from this project. Name the general concept and its standard term so the user can look it up.
