@@ -20,7 +20,8 @@ Recommended: you (the orchestrator) on Sonnet, medium effort. Reviewers set thei
 3. **Launch them in parallel** with the Agent tool. Give each the paths:
    `.review/<label>/diff.patch`, SPEC.md, AGENTS.md, the milestone in PLAN.md.
    Don't summarise the diff for them.
-4. **Verify.** For each finding, open the cited file and line. Keep it only if it holds.
+4. **Verify.** For each finding, open the cited file and line. Keep it only if it holds;
+   a reviewer's confidence or severity label isn't evidence.
    Merge duplicates. Write `.review/<label>/round-<k>.md` with: reviewer, severity
    (blocking / should-fix / nit), cite, claim, verdict (kept / dropped: why).
 5. **Fix** the blocking findings, then should-fix ones that are cheap. Run `scripts/check`.

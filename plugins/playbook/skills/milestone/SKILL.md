@@ -4,7 +4,7 @@ description: "The build loop for one milestone: plan, build feature by feature w
 argument-hint: "[milestone number]"
 ---
 
-Recommended: Sonnet, medium effort for building. Switch to Opus for a hard design problem.
+Recommended: Opus, medium effort. Sonnet is enough for a small, well-specified milestone.
 
 Current git state:
 !`git status --short --branch`
@@ -19,7 +19,8 @@ Milestone: $ARGUMENTS (if empty, use the lowest milestone with failing features)
    ask the user now rather than guessing.
 4. **Build, one feature at a time.** For each feature:
    - Write or extend a test for its acceptance criterion first, and watch it fail.
-   - Implement until the test passes and `scripts/check` passes.
+   - Implement until that test passes, running only the tests for what you changed. Then run
+     `scripts/check` once before committing; if it fails, fix it and run it again.
    - Set `passes: true` and list the test in `tests`. Change nothing else in features.json.
    - Commit: `F-<n>: <what it does>`.
 5. **Verify like a user.** Run the thing. For anything visual, save a screenshot to

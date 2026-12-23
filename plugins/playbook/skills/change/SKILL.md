@@ -15,7 +15,8 @@ The request: $ARGUMENTS
    what you tried. Don't fix what you can't see.
    **Small feature:** add an `AC-n` to SPEC.md only if the user approves (it's a promise), add the
    feature to features.json, write its test first.
-4. Fix until the test passes and `scripts/check` passes.
+4. Fix until the test passes, running only the tests for what you changed. Then `scripts/check`
+   must pass before you commit.
 5. Add a line under Unreleased in CHANGELOG.md (Fixed / Added / Changed).
 6. Update docs the change touches. If the bug revealed a missing check, add it.
 7. `/playbook:review` with the reviewers the change needs (often just spec and docs-drift),
