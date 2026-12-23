@@ -4,6 +4,17 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-22
+
+### Changed
+
+- Updated for Opus 5.6 and Sonnet 5.6.
+- `milestone`: recommends Opus at medium effort; runs only the changed tests while working, and
+  `scripts/check` before each commit.
+- `change`: same testing limit.
+- `review`, `overnight`: other agents' objections are judged by their evidence.
+- `agent-audit`: adds `/doctor prompt-audit` and steps for a new model.
+
 ## [0.1.1] - 2026-12-12
 
 ### Changed

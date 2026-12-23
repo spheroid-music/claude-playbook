@@ -16,7 +16,8 @@ Recommended: Opus, medium effort. Judging readiness is the important part.
    If any is "no", say what to do first and stop.
 2. Write `.claude/state/overnight-goal.md`: the goal (from $ARGUMENTS or the next milestone),
    the feature ids in scope, what "done" means, what to do when blocked (write it down, move
-   on, never edit SPEC.md), and that it must end by writing `progress/{date}-overnight.md`
+   on, never edit SPEC.md), that nobody will answer questions, that other agents' objections are
+   judged by their evidence, and that it must end by writing `progress/{date}-overnight.md`
    and updating STATE.md.
 3. Tell the user to run, in their own terminal (not inside Claude):
    ```
